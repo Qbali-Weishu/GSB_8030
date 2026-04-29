@@ -1,0 +1,7 @@
+1234567890
+ABCDEFGHIJ
+abcdefghij
+SKU-2024-001
+ITEM-A001-TEST
+https://www.example.com
+http://test.example.org/page
