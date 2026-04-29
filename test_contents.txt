@@ -1,0 +1,10 @@
+1234567890
+ABCDEFGHIJ
+abcdefghij
+仓库管理系统
+资产盘点编号
+会议签到二维码
+https://www.example.com
+http://test.example.org/page?id=123&name=test
+SKU-2024-001
+ITEM-A001-中文名称
