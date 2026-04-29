@@ -2,3 +2,5 @@
 output_code128
 output_qr
 output_ean13
+output_code128_v2
+output_ean13_v2
